@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*_secret*
+*_credentials*
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.streamlit/cache/
+.DS_Store
